@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function myForEach(arr,callback){
+            for(let i=0;i<arr.length;i++){
+                callback(arr[i],i,arr)
+            }
+        }
+        //callback in ra thong tin tung phan tu
+        function printinfo(element,index,array) {
+            console.log(
+                `Vi tri: ${index} | Phan tu :${element} | Mang:`,array
+            );
+        }
+        const number=[1,2,3,4,5,6]
+        myForEach(number,printinfo)
+    </script>
+</body>
+</html>

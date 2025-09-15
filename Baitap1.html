@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script >
+        function calculate(a,b,c) {
+            let result= a+b
+            c(result)
+        }
+        function callbackCalculate(result) {
+            console.log("Ket qua cua phep toan la",result);
+            document.write(`ket qua :${result}`)
+        }
+        let numberA =+prompt("Moi nhap so thu nhat");
+        let numberB =+prompt("Moi nhap so thu hai");
+        calculate(numberA,numberB,callbackCalculate)
+    </script>
+</body>
+</html>
